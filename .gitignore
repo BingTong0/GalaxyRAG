@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# API Keys
+openai_api_key.txt
+api_config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Evaluation results
+runs/
+eval_results/
+eval_results*.txt
+
+# Data
+# Include all corpus files
+
+# Jupyter
+.ipynb_checkpoints/
+
